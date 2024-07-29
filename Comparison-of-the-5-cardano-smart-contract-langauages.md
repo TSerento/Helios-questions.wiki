@@ -179,3 +179,49 @@ myByteArray = "Hello, OpShin!"`
 
 * Plut-ts : It offers a way to handle byte arrays like JavaScript. It typically uses the _Uint8Array_ type to handle binary data.
 Example: `const myByteArray: Uint8Array = new Uint8Array([72, 101, 108, 108, 111]);`
+
+8. **Create separated codes of each that uses if-else(simple example Helios, Plutus, Aiken, OpShin, Plut-ts)?**
+
+* Code for Helios : 
+`platform = input("Enter a platform (Helios): ")
+if platform.lower() == "helios":
+    print("Helios is a lightweight framework for building smart contracts on Cardano.")
+else:
+    print("Unknown platform. Please enter 'Helios'.")`
+
+* Code for Plutus : 
+`platform = input("Enter a platform (Plutus): ")
+if platform.lower() == "plutus":
+    print("Plutus is the smart contract platform for Cardano, allowing developers to write robust and secure contracts.")
+else:
+    print("Unknown platform. Please enter 'Plutus'.")`
+
+* Code for Aiken : 
+`platform = input("Enter a platform (Aiken): ")   
+if platform.lower() == "aiken":
+    print("Aiken is a framework designed to simplify the development of smart contracts on Cardano.")
+else:
+    print("Unknown platform. Please enter 'Aiken'.")`
+
+* Code for OpShin : 
+`platform = input("Enter a platform (OpShin): ")
+if platform.lower() == "opshin":
+    print("OpShin is a tool for conducting formal verification of smart contracts on the Cardano network.")
+else:
+    print("Unknown platform. Please enter 'OpShin'.")`
+
+* Code for Plut-ts : 
+`platform = input("Enter a platform (Plut-ts): ")
+if platform.lower() == "plut-ts":
+    print("Plut-ts is a TypeScript library for writing Plutus smart contracts.")
+else:
+    print("Unknown platform. Please enter 'Plut-ts'.")`
+(These code snippets use python)
+
+9. Explain how you can use a error builtin in your code.
+- user-friendly feedback when invalid input is detected.
+- Maintain control over program execution, keeping it from crashing unexpectedly.
+- Facilitate debugging and logging if required for more complex applications.
+
+By employing try and except along with raising specific exceptions, you can create a more robust and interactive user experience when working with inputs related to various platforms.
+
