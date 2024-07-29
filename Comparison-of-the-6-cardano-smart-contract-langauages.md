@@ -9,23 +9,65 @@
 Helios is mostly used for writing contracts that can be verified to ensure that they follow the rules and regulations of the properties.
 The other design of Helios is to also catch common errors in programming.
 
-* PLUTUS : 
+* **PLUTUS** : 
 Plutus is also a smart contract development platform but it associates with Cardano blockchain.
 It uses Haskell language, meaning it allows developers to write contracts in a more functional way.
 Like Helios PLUTUS also emphasizes on verification and safety.
 
-* Aiken : 
+* **Aiken** : 
 Aiken is a programming language designed specifically to develop smart contracts on the Algorand blockchain.
 This programming language has simplified syntax which makes its usage very easy to use.
 It also has integrating tools.
 
-* OpShin : 
+* **OpShin** : 
 OpShin (Operator Shin) is a programming language that also associates with smart contract development but on the Ethereum blockchain.
 Its design is to simplify development stages.
 It also has a High-level abstraction for contract development. 
 
-* Plut-ts : 
+* **Plut-ts** : 
 Plut-ts brings the Plutus environment to TypeScript developers.
 It bridges traditional web development with bloockchain technology
+
+2. **What are variables in Helios, Plutus, Aiken, OpShin, Plut-ts? and give an example.**
+
+Variables are used to store data that can be manipulated.
+
+* Helios : Variables here are defined using the _let _ keyword and their values cannot change after being set.
+For example: `let x : Integer = 5` `let y : Integer = x + 15  // y will now be 25` 
+
+* Plutus : Variables in plutus can be defined within functions or you can use a _let_ binding concept.
+For example: `myFunction :: Integer -> Integer
+myFunction x =
+    let y = x + 10
+    in y
+-- Usage: myFunction 5 will return 15`
+
+* Aiken : Variables in Aiken are the same as the variable declaration in Helios.
+
+* OpShin : OpShin variable declaration has a similar structure to javaScript.
+You can use _var_ or _let_.
+Variables declared with _var_ can be re-declared and updated.
+Variables declared with_ let_ can be updated but not re-declared in the same block.
+Examples : `var x = 10; // Global scope
+console.log(x); // Output: 10`
+
+
+`let a = 30;
+if (true) {
+    let b = 40; // Block scope
+    console.log(a); // Output: 30
+    console.log(b); // Output: 40
+}
+// console.log(b); // Uncaught ReferenceError: b is not defined
+`
+
+* Plut-ts : 
+Plut-ts uses a TypScript variable declaration sequence. 
+Its variables can be declared using _let, const, var_.
+For example: `const x: number = 5;
+const y: number = x + 10; // y will now be 15`
+
+
+
 
 
