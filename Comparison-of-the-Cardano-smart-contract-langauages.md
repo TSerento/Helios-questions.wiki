@@ -265,5 +265,47 @@ Well yes it does exist in these five languages. Although the terminology and the
 
 *  Plut-ts : Plut-ts leverages TypeScript's functionality to create enumerations directly. You can define enums using TypeScript's native enum feature.
 
-1.4 
+14. **How do redeemers interact with smart contracts in Helios compared to plutus, Aiken, OpShin and Plutus-ts?**
+
+* Helios : In Helios redeemers serve as parameters that can be passed to smart contracts during execution or run phase. They carry information which is necessory to validate the transaction and execute the logic.
+
+* Plutus : In Plutus redeemers are used to represent extra suppled information when the transaction is processed. When the UTXO is spent the user can provide a redeemer to the smart contract. This allows it to make decisions based on the given transaction context.
+
+* Aiken : Aiken follows similar principles to those of Plutus, utilizing redeemers to pass parameters into smart contract functions. They help facilitate execution by including precise logic tp determine the behavior pf the contract.
+
+* OpShin : OpShin operates on the principles of functional programming and often employs a similar approach to handle redeemers as seen in Aiken and Plutus. Redeemers in OpShin allow a contract to accept parameters that influence its execution. 
+
+* Plut-ts : Redeemers here are passed as arguments when you create transactions, enabling smart contracts to produce different outputs or effects based on the redeemer values.
+
+15. **What is are the common uses for enums and redeemers in Helios compared to plutus, Aiken, OpShin and Plutus-ts?**
+
+* Helios : (enums) - Enums can be used to represent different states of a contract (e.g., Pending, Active, Completed). This is helpful for tracking the lifecycle of a contract.
+(Redeemers) - Redeemers are used to pass additional parameters or conditions needed to validate a transaction. They clarify what action the user is trying to perform.
+
+* Plutus : (Enums) - Plutus utilizes enums to create types that make decision-making more type-safe, which is critical for preventing runtime errors within smart contract logic.
+(Redeemers) - Redeemers are used to provide inputs that modify how the contract executes. They can carry different data which helps in deciding the flow of contract logic.
+
+* Aiken : (Enums) - Enums help represent control structures which can guide the execution flow of the contract, defining allowable states, commands, or event types.
+(Redeemers) - Redeemers can indicate which action the user wants the contract to perform, leading to different execution paths. This allows complex interactions within the contract based on user input.
+
+* OpShin : (Enums) - They help in controlling the flow of contract execution by specifying acceptable actions. And allow developers to define specific types that can represent various operational states or modes within the smart contract.
+(Redeemers) - They enable the smart contract to change its behavior based on user-provided input, facilitating dynamic interactions.
+
+* Plut-ts : (Enums) - They can encapsulate finite sets of options, improving readability and maintainability of the code.
+(Redeemers) - They enable contracts to be executed differently based on the values provided in the redeemers
+
+16. **True or false a switch is an expression that is used to perform one or a specific type of action on the enum? Explain your answer.**
+
+True. Reason being is that a switch expression is commonly used to execute different actions based on the value of a enum.
+
+17. **Benefits of using Switch with Enums.**
+
+* Clear Structure : It provides a clear structure when handling multiple actions based on different enum values.
+
+* Maintainability : It improves maintainability by grouping related actions together, making the code easier to read and modify.
+
+* Exhaustiveness : It can enforce exhaustiveness checks, ensuring that all possible enum values are handled within the switch.
+
+18.
+
 
