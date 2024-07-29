@@ -67,6 +67,38 @@ Its variables can be declared using _let, const, var_.
 For example: `const x: number = 5;
 const y: number = x + 10; // y will now be 15`
 
+3. **Give primitive types in Helios, Plutus, Aiken, OpShin and Plut-ts (if some have)**
+* **Helios** :
+- Integer: Represents whole numbers.
+- Byte Strings: Arrays of bytes.
+- Booleans: Represents true or false values.
+- Address: Represents addresses on the blockchain.
+- Token: Represents tokens in the system. 
+
+* **Plutus** : 
+- Integer: Represents whole numbers.
+- ByteString: Represents sequences of bytes.
+- Unit: Represents a type with a single value (similar to void in some languages).
+- Boolean: True or False.
+- Data: Represents complex data types, including lists and tuples.
+- Scripts: A representation of the Plutus script type.
+
+* **Aiken** :
+- Int: Represents integer values.
+- Bool: Represents Boolean values.
+- String: Represents string values.
+- Bytes: Represents byte arrays.
+- List: Represents lists of values.
+- Map: A collection of key-value pairs.
+
+* **OpShin** : The opshin primitives align with those of Plutus.
+
+* **Plut-ts** : 
+- Integer: Represents whole numbers.
+- ByteString: Represents sequences of bytes.
+- Unit: Represents a type that has a single value.
+- Boolean: True or False.
+- Data: More complex types like lists and tuples.
 
 
 
