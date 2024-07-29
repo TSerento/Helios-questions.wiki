@@ -218,10 +218,23 @@ else:
     print("Unknown platform. Please enter 'Plut-ts'.")`
 (These code snippets use python)
 
-9. Explain how you can use a error builtin in your code.
+9. **Explain how you can use a error builtin in your code.**
 - user-friendly feedback when invalid input is detected.
 - Maintain control over program execution, keeping it from crashing unexpectedly.
 - Facilitate debugging and logging if required for more complex applications.
 
 By employing try and except along with raising specific exceptions, you can create a more robust and interactive user experience when working with inputs related to various platforms.
 
+10. **True or False? If function statements are defined using func do they return an arguments? Explain why.(In Helios, Plutus, Aiken, OpShin, Plut-ts)**
+
+If a function statement is defined using _func_, it can return an argument, that's if the provided function is coded to return that argument.
+Therefore it is _True_.
+
+When you define a function using _fun_c, you typically specify input parameters (arguments) that the function can take.
+
+11. **What are the type of classes used in Helios, Plutus, Aiken, OpShin, Plut-ts and how do they function?**
+
+* Helios and Plutus : Use type classes for polymorphism similar to Haskell.
+* Aiken : Offers a strong type system that permits generic programming but may not adhere to Haskell's type class model strictly.
+* OpShin : Provides strong typing and polymorphic capabilities akin to Haskell.
+* Plut-ts : Uses TypeScript’s features for structural typing but does not utilize type classes as Haskell does.
