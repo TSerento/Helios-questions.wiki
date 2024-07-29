@@ -127,3 +127,28 @@ const y: number = x + 10; // y will now be 15`
 - Objects: These allow for the creation of complex data structures through - named fields, similar to records or maps.
 - Tuples: Fixed-length collections that can hold a mixture of data types
 
+5. **How many comments can you use and show examples?**
+* **Helios** : single-line and multi-line comments can be used.
+- Single-line comments: Start with //
+- Multi-line comments: Enclosed with /* ... */
+
+* **Plutus** : uses a similar commenting style to Haskell
+- Single-line comments: Start with --
+- Multi-line comments: Enclosed with {- ... -}
+
+* **Aiken** : uses single-line and multi-line comments as well.
+- Single-line comments: Start with //
+- Multi-line comments: Enclosed with /* ... */
+
+* **OpShin** : comments are based on a syntax similar to Haskell.
+-Single-line comments: Start with --
+-Multi-line comments: Enclosed with {- ... -}
+
+* **Plut-ts** :  supports TypeScript commenting styles.
+- Single-line comments: Start with //
+- Multi-line comments: Enclosed with /* ... */
+
+
+
+
+
