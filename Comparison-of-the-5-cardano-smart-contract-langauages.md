@@ -238,3 +238,11 @@ When you define a function using _fun_c, you typically specify input parameters 
 * Aiken : Offers a strong type system that permits generic programming but may not adhere to Haskell's type class model strictly.
 * OpShin : Provides strong typing and polymorphic capabilities akin to Haskell.
 * Plut-ts : Uses TypeScript’s features for structural typing but does not utilize type classes as Haskell does.
+
+12. **Does Helios, Plutus, Aiken, OpShin, Plut-ts use a Struct?**
+
+Well yes it does exist in these five languages. Although the terminology and the implementation may differ on these languages.
+
+* Helios :  Helios does have a way to define structured data types, although its syntax may not use the term "struct" .  Instead, it allows developers to define records or data types that can group multiple fields, which serve a similar purpose to structs in languages like C or Rust. 
+
+*  Plutus : Supports algebraic data types and records. These allow you to define complex data structures that group together various fields. Due to is based on Haskell.
