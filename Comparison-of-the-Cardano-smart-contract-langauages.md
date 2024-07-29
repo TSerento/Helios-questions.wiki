@@ -306,6 +306,72 @@ True. Reason being is that a switch expression is commonly used to execute diffe
 
 * Exhaustiveness : It can enforce exhaustiveness checks, ensuring that all possible enum values are handled within the switch.
 
-18.
+18. **Create codes that show uses the conditional statements logic using if , else if and else at the same time. (Helios, Plutus, Aiken, OpShin and Plut-ts)**
 
+* Helios : The following codes are just examples samples:
+`contract ColorChecker(
+    color: String
+) = 
+    if (color == "Red") {
+        "The color is red."
+    } else if (color == "Green") {
+        "The color is green."
+    } else {
+        "Unknown color."
+    }`
 
+* Plutus : 
+`import           PlutusTx
+import           PlutusTx.Prelude
+
+-- Function to check color
+checkColor :: BuiltinString -> BuiltinString
+checkColor color =
+    if color == "Red" then
+        "The color is red."
+    else if color == "Green" then
+        "The color is green."
+    else
+        "Unknown color."`
+
+* Aiken : 
+`func color_checker(color: String) -> String {
+    if color == "Red" {
+        return "The color is red."
+    } else if color == "Green" {
+        return "The color is green."
+    } else {
+        return "Unknown color."
+    }
+}`
+
+*  OpShin : 
+`module ColorChecker where
+
+colorChecker :: String -> String
+colorChecker color =
+    if color == "Red" then
+        "The color is red."
+    else if color == "Green" then
+        "The color is green."
+    else
+        "Unknown color."
+-- Main entry point
+main = do
+    putStrLn (colorChecker "Red")
+    putStrLn (colorChecker "Green")
+    putStrLn (colorChecker "Blue")`
+
+* Plutus-ts : 
+`import { Language } from "@havenprotocol/haven-scripts";
+
+// Define a function to check color
+const colorChecker = (color: string): string => {
+    if (color === "Red") {
+        return "The color is red.";
+    } else if (color === "Green") {
+        return "The color is green.";
+    } else {
+        return "Unknown color.";
+    }
+};`
