@@ -456,7 +456,6 @@ getBalance addr balances =
 *  Plut-ts : 
 In Plut-ts you use TypeScript-like syntax)
 `Import { Map } from "unchangeable";
-
 // Define a type for balances
 type Balances = Map<string, number>;
 const deposit = (balances: Balances, sender: string): Balances => {
