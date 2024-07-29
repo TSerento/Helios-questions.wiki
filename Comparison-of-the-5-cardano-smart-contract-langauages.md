@@ -246,3 +246,24 @@ Well yes it does exist in these five languages. Although the terminology and the
 * Helios :  Helios does have a way to define structured data types, although its syntax may not use the term "struct" .  Instead, it allows developers to define records or data types that can group multiple fields, which serve a similar purpose to structs in languages like C or Rust. 
 
 *  Plutus : Supports algebraic data types and records. These allow you to define complex data structures that group together various fields. Due to is based on Haskell.
+
+* Aiken : Supports defining data types that can encapsulate multiple pieces of information, somewhat similar to structs. It uses a strong system type that facilitates creating complex data structures.
+
+* OpShin : OpShin is influenced by programming paradigms and it can define data types that have multiplr fields such as structs.
+
+* Plut-ts : Since its a TypeScript it supports TypeScript interfaces and type constructs, which can function the same as structs
+
+13. **Can you define an enum in Helios only or does it also cater Plutus, Aiken, Opshin, Plut-ts?**
+
+*  Helios : Helios does provide a way to define enums, although specific syntax examples may not be documented or widely known as it is a newer language in the smart contract domain. You can define an enum by grouping a set of related constants.
+
+*  Plutus : Plutus is based on Haskell, supports the concept of enumerations through algebraic data types. You can define a simple enum similarly to how you would in Haskell.
+
+* Aiken :  Aiken also supports defining enums through a feature akin to algebraic data types. You can define types that can take on specific variant values.
+
+* OpShin : Just like other programming languages, may provide a way to define specific types including enums. Here you can represent enums using alebraic data types
+
+*  Plut-ts : Plut-ts leverages TypeScript's functionality to create enumerations directly. You can define enums using TypeScript's native enum feature.
+
+1.4 
+
