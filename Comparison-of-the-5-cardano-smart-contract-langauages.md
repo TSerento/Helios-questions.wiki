@@ -101,5 +101,29 @@ const y: number = x + 10; // y will now be 15`
 - Data: More complex types like lists and tuples.
 
 
+4. **List and explain the container types in Helios, plutus,  Aiken, OpShin and Plut-ts.**
+* **Helios** : 
+- Lists: An ordered collection of elements of the same type.
+- Maps: A collection of key-value pairs where keys are unique and can be used to retrieve corresponding values
+- Tuples: Fixed-size collections of elements potentially of different types. Which they can be used group multiple values together as a single unit.
 
+* **Plutus** : It offers a rich set of container types
+- Lists: Similar to Helios, these are ordered collections of elements of the same type. Plutus provides various built-in functions for list manipulation.
+- Maps: These are associative arrays that link unique keys to values, allowing for efficient lookups and data management.
+- Multi-Currency Support: Plutus allows for collections of currencies, enabling the representation and management of multiple token types.
+
+* **Aiken** : 
+- List: Same similar collection found in other programing languages used to store multiple items of the same data type.
+- Maps: Key-value pairs that allow for efficient data retrieval and storage, essential for state management in contracts.
+- Records: Named field collections, similar to structs or objects in other programming languages, that allow for the grouping of related data.
+
+* **OpShin** : Container types in OpShin are limited though it has the same basic container types like Plutus.
+- Lists: Used to manage ordered collections of items.
+- Maps: For key-value associations, allowing easy data access.
+- Structs or Records: To group related variables together, though the exact -syntax and features may vary.
+
+* Plut-ts : 
+- Arrays: These are used for ordered collections of homogeneous elements, akin to lists in other languages.
+- Objects: These allow for the creation of complex data structures through - named fields, similar to records or maps.
+- Tuples: Fixed-length collections that can hold a mixture of data types
 
