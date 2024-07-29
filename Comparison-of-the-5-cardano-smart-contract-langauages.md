@@ -148,7 +148,34 @@ const y: number = x + 10; // y will now be 15`
 - Single-line comments: Start with //
 - Multi-line comments: Enclosed with /* ... */
 
+6. **What is the syntax for branching?**
 
+Branching allows you to execute different code destinations based on the condition put in place.
 
+* **Helios** : you can use _if-then-else _ statements for branching.
+* **Plutus** : you can also use _if-then-else_ for branching, similar to Haskell.
+* **Aiken** : Aiken utilizes the same if-then-else structure for conditional branching.
+* **OpShin** : OpShin also follows Haskell-like syntax and uses the _if-then-else_ construct for branching.
+* **Plut-ts** : In Plut-ts, you can use the same if-then-else construct as in TypeScript.
 
+7. **Explain a BytArray.**
+A ByeArray represents a sequence of bytes and is often utilized in smart contracts for various purposes, such as the handling of binary data, cryptographic hashes etc.
 
+*  Helios :  A _ByteArray _is typically represented using types like _ByteString_ in Helios
+Example: `let myByteArray : ByteString = "Hello, World!"`
+
+* Plutus : In Plutus arrays are represented with the type BteString, which is part of Haskell.
+Example: `import qualified Data.ByteString as BS
+let myByteArray :: BS.ByteString
+myByteArray = "Hello, World!"`
+
+*  Aiken :  Supports byte arrays but may refer to them differently. Why?It is because this language is designed to make things simple.
+Example: `let myByteArray = Bytes "Hello, World!"`
+
+* OpShin : OpShin retains Haskell-like contructs, the byte array operations can be done using ByteString, which help smooth out integration of the same libraries.
+Example: `import qualified Data.ByteString as BS
+let myByteArray :: BS.ByteString
+myByteArray = "Hello, OpShin!"`
+
+* Plut-ts : It offers a way to handle byte arrays like JavaScript. It typically uses the _Uint8Array_ type to handle binary data.
+Example: `const myByteArray: Uint8Array = new Uint8Array([72, 101, 108, 108, 111]);`
