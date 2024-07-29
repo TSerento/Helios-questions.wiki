@@ -375,4 +375,26 @@ const colorChecker = (color: string): string => {
     }
 };`
 
-19. 
+19. **What are the differences between let and _var _in Helios, Plutus, Aiken, OpShin and Plut-ts?(Compare)**
+
+* Helios : 
+-_let_ defines local unchangeable variables that cannot change.
+- _var_ is not defined.
+
+* Plutus :
+- _let_ is used for unchangeable local bindings, allowing no reassignment.
+- _var_ is not available
+
+* Aiken : 
+- _let_ creates unchangeable local values, which means once set, they do not change. 
+- No direct equivalent to mutable variables
+
+* OpShin :
+- _let_ is also for unchangeable bindings, aligning with functional programming principles.
+- No support for mutable state.
+
+* Plut-ts :
+- _let_ works similarly to _const_ in JavaScript for unchangeable binding.
+- _var_ is less aligned with the paradigm of immutable smart contracts, so let or _const_ is preferred.
+
+
