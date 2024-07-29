@@ -397,4 +397,76 @@ const colorChecker = (color: string): string => {
 - _let_ works similarly to _const_ in JavaScript for unchangeable binding.
 - _var_ is less aligned with the paradigm of immutable smart contracts, so let or _const_ is preferred.
 
+20. **Create a code on how would you implement a simple mapping in Helios, , Plutus, Aiken, OpShin and Plut-ts ?(Compare)?**
+
+Mapping is a common data structure used to associate keys with values. In various smart contract programming languages and platforms in which they can be implemented in different ways.
+The following codes are examples to demonstrate napping.
+
+* Helios : 
+`contract SimpleMapping {
+    mapping(address => uint) public balances;
+    public function deposit() {
+        balances[msg.sender] = balances[msg.sender] + 1; // Increment balance for sender
+    }
+    public function getBalance(address user) public view returns (uint) {
+        return balances[user];
+    }
+}`
+
+* Plutus : 
+In Plutus, you can use a data structure similar to maps to achieve this via Haskell's capabilities:
+`import           PlutusTx
+import qualified PlutusTx.Set as Set
+import qualified PlutusTx.Map as Map
+import           PlutusTx.Prelude
+-- Define a simple mapping using Plutus Map
+newtype Balances = Balances (Map.Map Address Integer)
+addBalance :: Address -> Balances -> Balances
+addBalance addr (Balances m) =
+    let newBalance = (Map.lookup addr m) >>= (\b -> Just (b + 1)) // Add or update balance
+    in Balances (Map.insert addr newBalance m)
+getBalance :: Address -> Balances -> Integer
+getBalance addr (Balances m) =
+    maybe 0 id (Map.lookup addr m) // Get balance or return 0 if not found`
+
+* Aiken :
+In Aiken, you can define a mapping through a simple structure:
+ `@entry
+func deposit(balances: Map<Address, Int>, sender: Address) -> Map<Address, Int> {
+    return Map.insert(sender, (Map.get(sender, balances) + 1), balances); // Increment sender's balance
+}
+@entry
+func get_balance(balances: Map<Address, Int>, user: Address) -> Int {
+    return Map.get(user, balances); // Retrieve balance for the user
+}`
+
+* OpShin : 
+`module SimpleMapping where
+import qualified Data.Map as Map
+type Balances = Map Address Integer
+deposit :: Address -> Balances -> Balances
+deposit addr balances =
+    let currentBalance = Map.findWithDefault 0 addr balances
+        newBalance = currentBalance + 1
+    in Map.insert addr newBalance balances
+getBalance :: Address -> Balances -> Integer
+getBalance addr balances =
+    Map.findWithDefault 0 addr balances`
+
+*  Plut-ts : 
+In Plut-ts you use TypeScript-like syntax)
+`Import { Map } from "unchangeable";
+
+// Define a type for balances
+type Balances = Map<string, number>;
+const deposit = (balances: Balances, sender: string): Balances => {
+    const currentBalance = balances.get(sender) || 0;
+    return balances.set(sender, currentBalance + 1); // Increment balance for sender
+};
+const getBalance = (balances: Balances, user: string): number => {
+    return balances.get(user) || 0; // Return user's balance or 0 if not found
+};`
+
+
+***
 
