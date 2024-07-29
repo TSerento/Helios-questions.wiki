@@ -364,7 +364,6 @@ main = do
 
 * Plutus-ts : 
 `import { Language } from "@havenprotocol/haven-scripts";
-
 // Define a function to check color
 const colorChecker = (color: string): string => {
     if (color === "Red") {
@@ -375,3 +374,5 @@ const colorChecker = (color: string): string => {
         return "Unknown color.";
     }
 };`
+
+19. 
